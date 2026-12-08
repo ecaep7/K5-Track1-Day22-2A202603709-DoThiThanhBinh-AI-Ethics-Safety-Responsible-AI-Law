@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Robotaxi Cruise kéo lê người đi bộ sau va chạm (San Francisco, 2023)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Cruise LLC (General Motors nắm đa số vốn) · phần mềm lái tự động không người lái (ADS), cụ thể là hệ thống con phát hiện va chạm (Collision Detection Subsystem) |
+| 2. Thời gian, địa điểm / bối cảnh | 02/10/2023 · San Francisco, California, Mỹ · xe Cruise chạy trên đường công cộng ở chế độ không có người lái |
+| 3. AI được dùng để làm gì | Điều khiển xe không người lái. Hệ thống con phát hiện va chạm có nhiệm vụ nhận ra va chạm và chọn phản ứng sau đó: tấp vào lề hoặc đứng yên. |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra:** một xe do người lái đâm một người đi bộ và hất người này vào ngay trước xe Cruise. Xe Cruise phanh gấp nhưng vẫn cán phải, rồi dừng lại. Hệ thống nhận nhầm đây là va chạm bên hông nên ra lệnh tấp vào lề, kéo lê người đang ở dưới gầm xe. Sau đó Cruise bỏ chi tiết kéo lê khỏi báo cáo gửi cơ quan quản lý NHTSA. |
+| 5. Số liệu có nguồn | • Hơn 20 feet (khoảng 6 m): quãng đường nạn nhân bị kéo lê [3] <br> • 950 bộ phần mềm bị triệu hồi, ước tính 100% có lỗi [1] <br> • 10–100 triệu dặm một lần, tính trung bình: ước tính của chính Cruise về khả năng lặp lại một va chạm có nguy cơ gây thương tích nghiêm trọng liên quan tới hệ thống con này [1] <br> • 1.113 báo cáo có xung đột với người đi bộ; trong đó 5 vụ va chạm với người đi bộ, 3 vụ có người bị thương [2] <br> • 1,5 triệu USD: tiền phạt theo thỏa thuận với NHTSA vì báo cáo thiếu [4] <br> • 500.000 USD: tiền phạt hình sự theo thỏa thuận hoãn truy tố vì nộp báo cáo sai [3] |
+| 6. Nguồn | [1] Equipment Recall Report (Section 573.6), đợt triệu hồi 23E-086 · Cruise LLC nộp, NHTSA đăng · 02/11/2023 · https://static.nhtsa.gov/odi/rcl/2023/RMISC-23E086-4326.pdf <br> [2] ODI Resume, Investigation PE23018 (bản đóng hồ sơ) · National Highway Traffic Safety Administration (NHTSA) · 14/01/2025 · https://static.nhtsa.gov/odi/inv/2023/INCLA-PE23018-11022.pdf <br> [3] Cruise Admits To Submitting A False Report To Influence A Federal Investigation And Agrees To Pay $500,000 · U.S. Attorney's Office, Northern District of California · 14/11/2024 · https://www.justice.gov/usao-ndca/pr/cruise-admits-submitting-false-report-influence-federal-investigation-and-agrees-pay <br> [4] NHTSA Announces Consent Order with Cruise After Company Failed to Fully Report Crash Involving Pedestrian · NHTSA · 30/09/2024 · https://www.nhtsa.gov/press-releases/consent-order-cruise-crash-reporting |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** Cruise thừa nhận hệ thống nhận sai loại va chạm và cho xe tấp vào lề thay vì đứng yên [1]; hệ thống phát hiện không nhận ra có người dưới gầm xe; Cruise nhận trách nhiệm về việc nộp báo cáo sai [3]. <br> **Nhận định của tôi:** "tấp vào lề" là quy tắc hợp lý cho va chạm nhẹ, nhưng nguy hiểm khi hệ thống chưa chắc có người dưới gầm xe. Khi không chắc, mặc định nên là đứng yên và chờ người xác nhận. Đây là suy luận của tôi. <br> **Chưa có bằng chứng:** phần thương tích nào do xe người lái gây ra, phần nào do xe Cruise; nguyên nhân kỹ thuật sâu hơn của việc nhận nhầm; hệ thống con này có dùng machine learning hay chỉ là luật lập trình sẵn (bốn nguồn trên không nói). |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Ngay sau khi xe đã dừng: hệ thống tự quyết định tấp vào lề khi người đi bộ vẫn đang ở dưới gầm xe [1][3] |
+| 2. Stakeholder bị ảnh hưởng | Người đi bộ (không dùng sản phẩm, và ban đầu bị một xe khác đâm); người đi đường khác ở nơi Cruise hoạt động; Cruise và General Motors; cơ quan quản lý NHTSA |
+| 3. Failure mode | **Không chuyển người (escalation failure)**, kiểu gần nhất trong 8 kiểu. Căn cứ: sau va chạm, phản ứng đúng là đứng yên, nhưng hệ thống nhận nhầm thành va chạm bên hông và tự xử lý tiếp bằng cách tấp vào lề [1]. Gốc của nó là lỗi nhận diện tình huống, loại mà danh sách 8 kiểu không có mục riêng. Nguồn không nói hệ thống có quy tắc chờ người xác nhận trước khi đi tiếp hay không. |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu để kết luận về lớp. Nguồn chỉ rõ **thành phần** lỗi là hệ thống con phát hiện va chạm, và bản sửa cũng là cập nhật thành phần này [1], nhưng không công bố kiến trúc bên trong. <br> **Giả thuyết: Safety system**, vì nguồn mô tả thành phần này chọn phản ứng để giảm rủi ro sau va chạm [1]. Cũng có thể bắt đầu từ **Model** (nhận diện), vì hệ thống không phát hiện có người dưới gầm xe [3]. |
+| 5. Harm xảy ra là gì? | **Người đi bộ:** bị xe Cruise cán và kéo lê hơn 20 feet (đã xảy ra) [3]; nguồn không tách phần thương tích do từng xe gây ra. <br> **Người đi đường khác:** gặp phản ứng sai tương tự nếu nằm thấp trên đường, trước đầu xe (nguy cơ, Cruise nêu trong [1]). <br> **Cruise và General Motors:** Cruise dừng đội xe không người lái, triệu hồi phần mềm, bị phạt (đã xảy ra) [1][3][4]; General Motors mất uy tín (nguy cơ). <br> **NHTSA:** nhận báo cáo thiếu chi tiết kéo lê (đã xảy ra) [3][4]; đánh giá sai mức nguy hiểm nếu không xem video (nguy cơ). |
+| 6. Harm lens | Injury (tổn hại thể chất) là chính. Phụ: financial loss với Cruise; misinformation với cơ quan quản lý (từ báo cáo của công ty, không phải từ AI). |
+| 7. Severity | **Cao:** nạn nhân bị kéo lê hơn 20 feet dưới gầm xe [3]; Cruise tự đánh giá lỗi này đi kèm nguy cơ thương tích nghiêm trọng [1]. Hồ sơ NHTSA ghi 0 ca tử vong [2], nên tôi không chấm mức Nghiêm trọng. |
+| 8. Scale | **Trực tiếp: 1 người** bị kéo lê [3]. **Phạm vi có thể bị ảnh hưởng:** 950 bộ phần mềm, ước tính 100% có lỗi [1]. Con số 950 là số bộ phần mềm, không phải số nạn nhân. |
+| 9. Probability | **5 va chạm trong 1.113 báo cáo xung đột với người đi bộ** [2], tức khoảng 0,45% (tôi tự tính). Đây là tỷ lệ va chạm khi đã có xung đột được ghi nhận, không phải xác suất trên mỗi chuyến đi, và không phải xác suất riêng của lỗi kéo lê. |
+| 10. Frequency | **Trung bình 10–100 triệu dặm một lần** theo ước tính của chính Cruise [1]. Nguồn không cho số dặm mỗi tháng nên không đổi được sang tần suất theo thời gian. |
+| 11. Vì sao? | **Severity** dựa trên mô tả của [3] và đánh giá rủi ro trong [1]. **Scale** tách số người bị hại với số bộ phần mềm có lỗi. **Probability** tính từ số liệu NHTSA [2], chỉ đúng trong nhóm đã có xung đột. **Frequency** là số do công ty tự ước tính [1], khoảng dao động rộng tới 10 lần, và tôi chưa tìm thấy bên độc lập nào xác nhận. Lỗi hiếm nhưng hậu quả nặng, nên không thể chỉ nhìn tần suất để xếp ưu tiên. |

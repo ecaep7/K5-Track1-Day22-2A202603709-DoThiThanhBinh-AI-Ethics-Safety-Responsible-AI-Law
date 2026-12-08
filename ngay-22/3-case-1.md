@@ -1,4 +1,4 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — Xe thử nghiệm tự lái của Uber gây tử vong cho người đi bộ (Tempe, 2018)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Uber Technologies, bộ phận Advanced Technologies Group (ATG) · hệ thống lái tự động đang phát triển (automated driving system, ADS) lắp trên xe Volvo XC90 đời 2017 |
+| 2. Thời gian, địa điểm / bối cảnh | 21:58 ngày 18/03/2018 · đường N. Mill Avenue, Tempe, Arizona, Mỹ · xe chạy thử trên đường công cộng ở chế độ tự động, có một người giám sát ngồi ghế lái |
+| 3. AI được dùng để làm gì | Phát hiện và phân loại vật thể quanh xe, dự đoán đường đi của chúng, rồi điều khiển xe. Người giám sát phải theo dõi và can thiệp khi cần. |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra:** xe đâm một người đi bộ đang dắt xe đạp băng qua đường ở chỗ không có vạch; người này tử vong. Hệ thống phát hiện có vật thể nhưng không lần nào phân loại đúng là người đi bộ. Khi nhận ra sắp va chạm, nó nén phanh 1 giây theo thiết kế và trông vào người giám sát, trong khi người giám sát đang nhìn xuống. |
+| 5. Số liệu có nguồn | • 5,6 giây: từ lúc hệ thống phát hiện nạn nhân tới lúc va chạm [1][2] <br> • 1,2 giây: thời gian còn lại khi hệ thống xác định sắp va chạm [1, tr. 17] <br> • 1 giây: thời gian hệ thống nén phanh khi gặp tình huống khẩn cấp [1, tr. 14] <br> • 34%: tỷ lệ thời gian người giám sát nhìn xuống phía dưới bảng điều khiển giữa, trong 31,5 phút xe lăn bánh trên đường công cộng trước va chạm [1, tr. 18] <br> • 17/20 kịch bản mô phỏng của Volvo: tính năng tự phanh có sẵn của xe, vốn bị tắt ở chế độ tự động, tránh được va chạm; mô phỏng giả định cảm biến hoạt động lý tưởng [1, tr. 21–22] <br> • 37 vụ va chạm và sự cố của xe thử nghiệm ATG ở chế độ tự động, từ 09/2016 tới 03/2018, chưa tính vụ Tempe; trong đó 33 vụ là xe khác đâm vào xe ATG [1, tr. 19] <br> • 1 người đi bộ tử vong [1][2] |
+| 6. Nguồn | [1] Collision Between Vehicle Controlled by Developmental Automated Driving System and Pedestrian, Tempe, Arizona, March 18, 2018 (báo cáo NTSB/HAR-19/03; số trang là số in trên báo cáo) · National Transportation Safety Board (NTSB) · thông qua 19/11/2019 · https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR1903.pdf <br> [2] Collision Between Vehicle Controlled by Developmental Automated Driving System and Pedestrian (trang điều tra HWY18MH010) · NTSB · truy cập 08/12/2026 · https://www.ntsb.gov/investigations/Pages/HWY18MH010.aspx |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** NTSB kết luận nguyên nhân chính là người giám sát không theo dõi đường và hệ thống vì mất tập trung vào điện thoại. Các yếu tố góp phần gồm: Uber ATG đánh giá rủi ro, giám sát nhân viên và phòng ngừa sự chủ quan đều chưa đủ; nạn nhân sang đường ngoài vạch; bang Arizona giám sát thử nghiệm chưa đủ [1][2]. <br> **Nhận định của tôi:** đặt một người ngồi trông máy không tự động tạo ra human-in-the-loop. Hệ thống chỉ nhận ra nguy hiểm 1,2 giây trước va chạm và không cảnh báo khi bắt đầu nén phanh, nên dồn bước cuối cho con người là thiết kế yếu. Đây là suy luận của tôi; NTSB cho rằng nếu chú ý quan sát đường, người giám sát nhiều khả năng đã kịp tránh hoặc giảm nhẹ va chạm [1]. <br> **Chưa có bằng chứng:** tính năng tự phanh của Volvo chắc chắn cứu được nạn nhân ngoài đời (mới là mô phỏng); 37 vụ trước đó có cùng kiểu lỗi với vụ này. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | 1,2 giây trước va chạm: hệ thống xác định sắp đâm, nhưng nén phanh 1 giây để kiểm tra lại và chờ người giám sát tiếp quản, mà không báo cho người giám sát khi bắt đầu nén phanh [1, tr. 14, 17] |
+| 2. Stakeholder bị ảnh hưởng | Người đi bộ (không dùng sản phẩm); người thân nạn nhân; người giám sát trên xe; người đi đường khác ở nơi thử nghiệm; Uber ATG; cơ quan quản lý bang Arizona |
+| 3. Failure mode | **1. Tin AI quá mức (over reliance).** Căn cứ: NTSB kết luận việc người giám sát mất tập trung kéo dài là hệ quả điển hình của sự chủ quan khi giám sát hệ thống tự động (automation complacency) [1, phần Findings]. <br> **2. Không chuyển người (escalation failure).** Căn cứ: thiết kế trông vào người giám sát tiếp quản, nhưng không có cảnh báo khi bắt đầu nén phanh [1, tr. 14]. |
+| 4. Layer bắt đầu lỗi | NTSB mô tả rõ thiết kế nên các điểm yếu dưới đây có căn cứ; việc xếp vào 4 lớp của slide là của tôi. <br> **Model (nhận diện, dự đoán):** nạn nhân bị đổi nhãn qua lại giữa xe, xe đạp và vật khác; thiết kế không tính tới người sang đường ngoài vạch [1, tr. 16–17]. <br> **Safety system:** nén phanh 1 giây; không phanh khẩn cấp chỉ để giảm nhẹ va chạm; tính năng cảnh báo và tự phanh của Volvo bị tắt mà không được thay thế đầy đủ [1]. <br> **Giao diện:** không báo cho người giám sát khi nén phanh [1, tr. 14]. <br> **Giả thuyết của tôi về lớp bắt đầu:** Model, vì phân loại sai xảy ra trước; Safety system là lớp đáng ra phải chặn lỗi đó nhưng không chặn được. |
+| 5. Harm xảy ra là gì? | **Người đi bộ:** tử vong (đã xảy ra) [1][2]. <br> **Người thân nạn nhân:** khủng hoảng tinh thần, khó khăn tài chính (nguy cơ; hai nguồn không mô tả). <br> **Người giám sát:** không bị thương [2]; sang chấn tâm lý, trách nhiệm pháp lý (nguy cơ; tôi không dùng nguồn nào về phần này). <br> **Người đi đường khác:** bị đâm nếu gặp tình huống tương tự (nguy cơ). <br> **Uber ATG:** phải dừng thử nghiệm trên đường công cộng ở mọi cơ sở ngay sau vụ việc (đã xảy ra) [1, mục 1.9]; mất uy tín (nguy cơ). <br> **Bang Arizona:** bị NTSB nêu là giám sát thử nghiệm chưa đủ (đã xảy ra) [1][2]; người dân giảm niềm tin (nguy cơ). |
+| 6. Harm lens | Injury (tổn hại thể chất, ở đây là tử vong) |
+| 7. Severity | **Nghiêm trọng:** người đi bộ tử vong trong vụ va chạm [1][2]; hậu quả không thể khắc phục. |
+| 8. Scale | **Trực tiếp: 1 người tử vong** [1][2]. Phạm vi có thể chịu rủi ro rộng hơn: Uber ATG thử nghiệm ở 5 địa điểm là Tempe, Scottsdale, San Francisco, Pittsburgh và Toronto [1, tr. 19]. Tôi không có số người đi đường đã gặp xe thử nghiệm. |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | **37 vụ va chạm và sự cố** từ 09/2016 tới 03/2018, chưa tính vụ Tempe [1, tr. 19]. Đây là tần suất của mọi loại sự cố ở chế độ tự động, không phải của riêng lỗi không nhận ra người đi bộ; chỉ 2 trong 37 vụ là xe ATG đâm vào vật khác. |
+| 11. Vì sao? | **Severity** dựa trên hậu quả tử vong đã được xác nhận [1][2]. **Scale** dựa trên số nạn nhân và số địa điểm thử nghiệm [1]. **Probability** không chấm được vì thiếu mẫu số: cần số lần xe gặp người sang đường ngoài vạch và số lần nhận diện sai; lấy 37 vụ để suy ra xác suất tử vong sẽ sai. **Frequency** có số theo thời gian, nhưng chỉ đúng cho sự cố nói chung. Severity cao nhất không có nghĩa là lỗi này xảy ra thường xuyên. |

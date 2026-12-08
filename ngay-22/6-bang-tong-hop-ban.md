@@ -11,7 +11,7 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
+| Mobility / autonomous driving (Đỗ Thị Thanh Bình) | Cao: AI trực tiếp điều khiển xe, sai là chạm tới tính mạng, không hoàn tác được | Injury (tổn hại thể chất) | Model (giả thuyết), Safety system không chặn được lỗi; case Uber | Cao: duyệt tình huống khó trước khi ra đường; khi chạy, xe tự phanh hoặc đứng yên rồi người mới duyệt đi tiếp; điều tra sau mỗi va chạm |
 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
 
