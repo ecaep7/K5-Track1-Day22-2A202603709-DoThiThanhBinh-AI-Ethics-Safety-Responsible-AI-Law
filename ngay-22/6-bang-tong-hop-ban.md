@@ -1,25 +1,26 @@
 # 6 · Bảng tổng hợp ngắn của cả bàn
-
+ 
 > Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
-
-- Bàn số: <!-- Điền -->
-- Thành viên và ngành: <!-- Điền: Họ tên — ngành; Họ tên — ngành; … -->
-
+ 
+- Bàn số: Bàn ở hướng 9 giờ, nhìn từ phía bảng xuống
+- Thành viên và ngành: Nguyễn Văn Ba — Y tế / symptom checker / health assistant; Đỗ Thị Thanh Bình — Mobility / autonomous driving; Nguyễn Minh Quân — HR / tuyển dụng
+ 
 ## A · Tổng hợp theo ngành
-
+ 
 Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung một dòng. Thêm hoặc xóa dòng cho vừa số ngành.
-
+ 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| Mobility / autonomous driving (Đỗ Thị Thanh Bình) | Cao: AI trực tiếp điều khiển xe, sai là chạm tới tính mạng, không hoàn tác được | Injury (tổn hại thể chất) | Model (giả thuyết), Safety system không chặn được lỗi; case Uber | Cao: duyệt tình huống khó trước khi ra đường; khi chạy, xe tự phanh hoặc đứng yên rồi người mới duyệt đi tiếp; điều tra sau mỗi va chạm |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-
+| Y tế / symptom checker / health assistant (Nguyễn Văn Ba) | Cao: gợi ý của AI quyết định ai được bác sĩ xem trước, ai được chăm sóc thêm; quyền lợi bị ảnh hưởng là sức khỏe, tính mạng, quyền tiếp cận chăm sóc; bệnh nhân thường không biết điểm số AI tham gia nên không có cách phản đối. Y tế nằm trong danh mục rủi ro cao của QĐ 33/2026 | Injury (nguy cơ chậm phát hiện bệnh) và misinformation (hiệu năng công bố khác thực tế), case Epic Sepsis Model | Model, có căn cứ (AUC 0,63, độ nhạy 33% khi kiểm định độc lập); Giao diện / ngưỡng cảnh báo là giả thuyết | Cao, ở ba thời điểm: trước triển khai, hội đồng lâm sàng tự kiểm định mô hình trên bệnh nhân của bệnh viện và kiểm tra chênh lệch giữa các nhóm; khi dùng, bác sĩ xem cảnh báo, có quyền bỏ qua và ghi lý do, chatbot phải chuyển sang người thật với chủ đề nguy hiểm; sau triển khai, theo dõi định kỳ tỷ lệ bỏ sót, cảnh báo sai và tỷ lệ gạt |
+| Mobility / autonomous driving (Đỗ Thị Thanh Bình) | Cao: AI trực tiếp điều khiển xe, sai là chạm tới tính mạng, không hoàn tác được | Injury (tổn hại thể chất), case Uber Tempe 2018 | Model (giả thuyết), Safety system không chặn được lỗi; case Uber | Cao: duyệt tình huống khó trước khi ra đường; khi chạy, xe tự phanh hoặc đứng yên rồi người mới duyệt đi tiếp; điều tra sau mỗi va chạm |
+| HR / tuyển dụng (Nguyễn Minh Quân) | Cao: khi hệ thống tự loại hồ sơ hoặc xếp hạng để giới hạn danh sách được đọc, kết quả ảnh hưởng trực tiếp đến cơ hội phỏng vấn và việc làm; ứng viên khó yêu cầu xem xét lại nếu thư từ chối thiếu tiêu chí và kênh phản hồi | Opportunity loss (mất cơ hội việc làm), case iTutorGroup | Chưa đủ dữ liệu. Giả thuyết: Safety system, vì bộ lọc quyết định hồ sơ nào được xử lý tiếp đã áp điều kiện tuổi theo giới | Cao: trước khi triển khai hoặc đổi tiêu chí, trưởng nhóm tuyển dụng và người phụ trách tuân thủ kiểm tra quy tắc loại hồ sơ và chênh lệch giữa các nhóm; trước khi gửi thư từ chối, chuyên viên tuyển dụng xem hồ sơ, có quyền đảo quyết định và phải ghi lý do; ứng viên có thể yêu cầu người khác xem xét |
+ 
 ## B · Bốn câu hỏi
-
+ 
 | Câu hỏi | Kết luận của bàn | Case dẫn chứng |
 |---|---|---|
-| Ngành nào high stakes hơn? | <!-- Điền --> | <!-- Điền: tên case (người — ngành) --> |
-| Harm nào hay lặp lại? | <!-- Điền --> | <!-- Điền --> |
-| Layer nào hay bắt đầu lỗi? | <!-- Điền --> | <!-- Điền --> |
-| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | <!-- Điền --> | <!-- Điền --> |
+| Ngành nào high stakes hơn? | Cả 3 ngành đều được chấm Cao. Bàn xếp **Mobility cao nhất**: tác hại là tử vong, quyết định trong vài giây, không hoàn tác được. **Y tế đứng thứ hai, rất sát**: tác hại cũng là sức khỏe, tính mạng, nhưng thường có bác sĩ ở giữa và có thời gian hơn (trong case Epic, cảnh báo đến trước khi nhiễm trùng huyết khởi phát với trung vị 2,5 giờ). **HR thứ ba**: mất cơ hội việc làm là nghiêm trọng nhưng còn khắc phục được một phần, ứng viên bị loại đã được bồi thường qua dàn xếp | Uber ATG Tempe 2018: 1 người đi bộ tử vong (Đỗ Thị Thanh Bình — Mobility); Epic Sepsis Model: bỏ sót 1.709 ca nhiễm trùng huyết, 67% (Nguyễn Văn Ba — Y tế); iTutorGroup: hơn 200 ứng viên bị loại, dàn xếp 365.000 USD (Nguyễn Minh Quân — HR) |
+| Harm nào hay lặp lại? | **Injury** lặp lại ở 2/3 ngành (Mobility đã xảy ra; Y tế là nguy cơ). Pattern rõ nhất giữa cả 3 ngành: **người chịu hại chính không phải người dùng công cụ**. Người đi bộ không dùng xe tự lái; ứng viên không dùng phần mềm sàng lọc; bệnh nhân không dùng mô hình cảnh báo, người dùng là bác sĩ | Uber ATG Tempe 2018 (Đỗ Thị Thanh Bình — Mobility); Epic Sepsis Model (Nguyễn Văn Ba — Y tế); iTutorGroup (Nguyễn Minh Quân — HR) |
+| Layer nào hay bắt đầu lỗi? | **Model** xuất hiện ở 2/3 ngành: có căn cứ ở Y tế (kiểm định độc lập đo được AUC 0,63), là giả thuyết ở Mobility. **Safety system** xuất hiện ở 2/3 ngành: Mobility (NTSB mô tả thiết kế không phanh khẩn cấp) và HR (giả thuyết). Bàn kết luận không có một lớp duy nhất; vì phần lớn layer trong bảng là giả thuyết, kết luận này cũng chỉ ở mức giả thuyết | Epic Sepsis Model (Nguyễn Văn Ba — Y tế); Uber ATG Tempe 2018 (Đỗ Thị Thanh Bình — Mobility); iTutorGroup (Nguyễn Minh Quân — HR) |
+| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | **Mobility cần guardrail tự động chặt nhất**: con người không kịp phản ứng trong 1–2 giây, nên xe phải tự dừng trước. **Y tế và HR có thời gian nên human-in-the-loop dùng được**, nhưng ở Y tế người duyệt dễ bị quá tải: trong case Epic, 18% bệnh nhân bị cảnh báo mà chỉ 12% cảnh báo là đúng, nên bác sĩ có thể quen bỏ qua. Vì vậy Y tế cần thêm bước kiểm định độc lập trước khi triển khai và giới hạn số cảnh báo, không chỉ đặt một người duyệt | Uber ATG Tempe 2018 (Đỗ Thị Thanh Bình — Mobility); Epic Sepsis Model (Nguyễn Văn Ba — Y tế); iTutorGroup (Nguyễn Minh Quân — HR) |
+ 
